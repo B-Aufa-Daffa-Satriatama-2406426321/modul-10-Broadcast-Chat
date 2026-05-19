@@ -20,3 +20,10 @@ Ketika ketik pesan di salah satu client, maka pesan tersebut akan dikirim ke ser
 # Eksperimen 2.2
 
 2. Ya, server.rs juga menggunakan websocket protocol, sehingga port yang digunakan harus sama dengan port yang digunakan di client.rs. Jika port yang digunakan di server.rs adalah 8080, maka port yang digunakan di client.rs juga harus 8080. Tepatnya, ini didefinisikan di fungsi main() di kedua file tersebut. 
+
+# Eksperimen 2.3
+
+![](./images/Screenshot%20(765).png)
+![](./images/Screenshot%20(766).png)
+
+3. Saya mencari bagian dari kode yang menampilkan pesan. Setelah saya menemukan bagian tersebut, saya memodifikasi kode tersebut agar menampilkan alamat IP dan port dari client yang mengirim pesan. Saya menggunakan metode split_once() untuk memisahkan alamat IP dan port dari pesan yang dikirim oleh client. Setelah itu, saya menggunakan metode rsplit_once() untuk memisahkan alamat IP dan port dari string yang berisi alamat IP dan port. Terakhir, saya menampilkan alamat IP, port, dan pesan yang dikirim oleh client.

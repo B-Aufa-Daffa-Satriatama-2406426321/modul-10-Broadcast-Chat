@@ -32,7 +32,13 @@ async fn main() -> Result<(), tokio_websockets::Error> {
                         }
 
                         if let Some(text) = msg.as_text() {
-                            println!("{text}");
+                            if let Some((addr, message)) = text.split_once(": ") {
+                                if let Some((ip, port)) = addr.rsplit_once(':') {
+                                    println!("from {ip}:{port} '{message}'");
+                                }
+                            } else {
+                                println!("from {text}");
+                            }
                         }
                     }
                     None => break,
