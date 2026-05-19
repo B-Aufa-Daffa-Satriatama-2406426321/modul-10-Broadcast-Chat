@@ -1,4 +1,4 @@
-1. 
+# Broadcast Chat
 
 ![](./images/Screenshot%20(761).png)
 ![](./images/Screenshot%20(762).png)
@@ -16,3 +16,7 @@ Cara run:
 8. Pesan yang dikirim akan diterima oleh semua client yang terhubung ke server
 
 Ketika ketik pesan di salah satu client, maka pesan tersebut akan dikirim ke server, dan server akan mengirimkan pesan tersebut ke semua client yang terhubung, termasuk client yang mengirim pesan tersebut. Sehingga, semua client akan menerima pesan yang sama.
+
+# Eksperimen 2.2
+
+2. Ya, server.rs juga menggunakan websocket protocol, sehingga port yang digunakan harus sama dengan port yang digunakan di client.rs. Jika port yang digunakan di server.rs adalah 8080, maka port yang digunakan di client.rs juga harus 8080. Tepatnya, ini didefinisikan di fungsi main() di kedua file tersebut. 
